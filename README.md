@@ -39,7 +39,7 @@ Mean Absolute Percentage Error (MAPE)
 * Model Evaluation
 * Exploratory Data Analysis (EDA)
 
-## Author
+
 
 Abbas
 Aspiring Data Scientist
